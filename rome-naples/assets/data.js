@@ -159,7 +159,10 @@ window.TRIP = {
         { t: "12:00", at: "prati", text: "两位朋友：圣天使堡内部（约 16€，可选），或者 Prati 区 Via Cola di Rienzo 逛街、Mercato Trionfale 菜市场买水果火腿面包，找地方歇脚" },
         { t: "15:15", spot: "angelo", text: "在圣天使桥会合：桥上 10 尊天使各拿一件耶稣受难的刑具", tag: "photo", jojo: true },
         { t: "16:30", text: "在桥上看日落（约 16:35），沿台伯河南岸往下游走约 25 分钟，从西斯托桥（Ponte Sisto）过河" },
-        { t: "17:30", spot: "trastevere", text: "特拉斯提弗列：Santa Maria in Trastevere 广场（金色马赛克，免费）→ Via della Lungaretta 一带小巷；先在 Supplì Roma 垫一口，晚饭 Da Enzo al 29（要排队）" }
+        { t: "17:30", spot: "trastevere", text: "特拉斯提弗列：Santa Maria in Trastevere 广场（金色马赛克，免费）→ Via della Lungaretta 一带小巷；在 Supplì Roma 买几个炸饭团尝尝（2–3€ / 个），别吃太饱" },
+        { t: "18:30", at: "trastevere", text: "打车约 15 分钟（三人分摊）或公交约 30 分钟去 Via Accursio（出发前用 Google Maps 查实时路线）" },
+        { t: "19:00", at: "joseph", text: "晚饭 Joseph Ristorante：罗马面（carbonara / amatriciana / cacio e pepe）、Pinsa 披萨、炭烤肉，人均约 25€；19:00 开门，提前打 06 6623887 订位。大块牛排按公斤算，点前问价" },
+        { t: "20:45", at: "camping", text: "走到 Cornelia 坐 246 / 247 路公交回营地（约 15 分钟）" }
       ],
       note: "12/8 是节日，梵蒂冈博物馆闭馆，所以只能 12/7。博物馆按时段入场，晚到可能进不去；Yifan 带学生证、在读证明和护照。"
     },
@@ -286,6 +289,7 @@ window.TRIP = {
     prati: { n: "Prati 区 Via Cola di Rienzo（朋友）", q: "Via Cola di Rienzo, Roma", ll: [41.9076, 12.4640], city: "rome" },
     angelo: { n: "圣天使堡 / 圣天使桥", q: "Ponte Sant'Angelo, Roma", ll: [41.9020, 12.4666], city: "rome" },
     trastevere: { n: "特拉斯提弗列", q: "Santa Maria in Trastevere, Roma", ll: [41.8894, 12.4700], city: "rome" },
+    joseph: { n: "Joseph Ristorante", q: "Joseph Ristorante, Via Accursio 12, Roma", ll: [41.89988, 12.42791], city: "rome" },
     bocca: { n: "真理之口", q: "Bocca della Verità, Roma", ll: [41.8881, 12.4815], city: "rome" },
     circo: { n: "大竞技场遗址", q: "Circo Massimo, Roma", ll: [41.8861, 12.4851], city: "rome" },
     aranci: { n: "橘子花园 / 骑士团钥匙孔", q: "Giardino degli Aranci, Roma", ll: [41.8844, 12.4795], city: "rome" },
@@ -444,7 +448,8 @@ window.TRIP = {
         { n: "Mercato Trionfale", q: "Mercato Trionfale, Via Andrea Doria, Roma", what: "本地人的室内菜市场，买水果、火腿面包，便宜", when: "朋友们 12:00–15:00 在 Prati 时" },
         { n: "Sciascia Caffè 1919", q: "Sciascia Caffè, Via Fabio Massimo 80, Roma", what: "Prati 区的老咖啡馆，巧克力咖啡", when: "等博物馆前后" },
         { n: "Supplì Roma", q: "Supplì Roma, Via di San Francesco a Ripa 137, Roma", what: "特拉斯提弗列的老店，supplì 和切块披萨", when: "晚上先垫一口" },
-        { n: "Da Enzo al 29", q: "Da Enzo al 29, Via dei Vascellari 29, Roma", what: "罗马四大面和炸朝鲜蓟，通常要排队，开门前 20–30 分钟到", when: "晚饭（约 25–35€ / 人）" },
+        { n: "Joseph Ristorante", q: "Joseph Ristorante, Via Accursio 12, Roma", what: "Cornelia 附近本地人常去的店：罗马面、Pinsa、炭烤肉，价格实在，可电话订位", when: "19:00 晚饭（约 25€ / 人）" },
+        { n: "Da Enzo al 29（备选）", q: "Da Enzo al 29, Via dei Vascellari 29, Roma", what: "特拉斯提弗列的名店，罗马面和炸朝鲜蓟，排队长、人均约 35€", when: "想在特拉斯提弗列坐下吃时" },
         { n: "Fior di Luna", q: "Fior di Luna, Via della Lungaretta 96, Roma", what: "手工 gelato，用当季原料", when: "饭后" }
       ] },
       { d: "12/8", area: "真理之口 → Testaccio → 人民广场 → 西班牙台阶", list: [
